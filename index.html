@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>RN Bundle 100-Day Launch Guide</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="app-header">
+      <div>
+        <p class="eyebrow">Get-to-Green implementation roadmap</p>
+        <h1>RN Bundle 100-Day Launch Guide</h1>
+        <p class="intro">
+          A reproducible 14-week sprint guide for hospital power teams, unit managers,
+          RN Bundle coaches, and Patient Experience partners.
+        </p>
+      </div>
+      <div class="launch-panel" aria-label="Launch settings">
+        <label for="hospitalName">Hospital</label>
+        <input id="hospitalName" type="text" value="Partner Hospital">
+        <label for="launchDate">Launch date</label>
+        <input id="launchDate" type="date">
+      </div>
+    </header>
+
+    <main>
+      <section class="control-bar" aria-label="Guide controls">
+        <div>
+          <p class="control-label">View by role</p>
+          <div class="role-tabs" id="roleTabs"></div>
+        </div>
+        <div class="progress-box">
+          <p class="control-label">Current view</p>
+          <strong id="currentRole">All roles</strong>
+          <span id="currentWindow">Full launch path</span>
+        </div>
+      </section>
+
+      <section class="timeline-section" aria-label="100 day timeline">
+        <div class="section-heading">
+          <h2>Timeline</h2>
+          <p>Click a milestone to see expectations, owners, checklists, and risks.</p>
+        </div>
+        <div class="timeline" id="timeline"></div>
+      </section>
+
+      <section class="detail-grid">
+        <article class="detail-panel" id="milestoneDetail" aria-live="polite"></article>
+        <aside class="side-panel">
+          <div class="mini-section">
+            <h2>Readiness Snapshot</h2>
+            <div class="readiness-list" id="readinessList"></div>
+          </div>
+          <div class="mini-section">
+            <h2>Meeting Cadence</h2>
+            <ul id="meetingCadence"></ul>
+          </div>
+        </aside>
+      </section>
+
+      <section class="templates-section">
+        <div class="section-heading">
+          <h2>Reusable Templates</h2>
+          <p>Standard artifacts to copy into each hospital launch.</p>
+        </div>
+        <div class="template-grid" id="templateGrid"></div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
